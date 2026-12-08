@@ -67,10 +67,9 @@ Meu foco é transformar processos manuais, planilhas desconexas e operações cr
 
 ---
 
-### 📂 Repositórios Recomendados
+### 📂 Repositório em Destaque
 
-- 📊 **[operational-analytics-dashboard](https://github.com/AlmadaJulio/operational-analytics-dashboard)** — Dashboards operacionais, modelagem de indicadores e análise de performance.
-- 🧭 **[data-journey](https://github.com/AlmadaJulio/data-journey)** — Estudos aplicados, pipelines de dados, SQL analítico e projetos de engenharia de dados.
+- 📊 **[operational-analytics-dashboard](https://github.com/AlmadaJulio/operational-analytics-dashboard)** — Pipeline ETL em Python, modelagem dimensional, carga em PostgreSQL/Supabase e dashboards operacionais/comerciais no Power BI.
 
 ---
 
